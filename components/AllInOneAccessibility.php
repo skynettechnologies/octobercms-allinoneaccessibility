@@ -1,20 +1,19 @@
-<?php
-
-namespace SkynetTechnologies\AllInOneAccessibility\Components;
+<?php namespace SkynetTechnologies\AllInOneAccessibility\Components;
 
 use Cms\Classes\ComponentBase;
-use Event;
 
-use SkynetTechnologies\AllInOneAccessibility\Models\Settings;
-
+/**
+ * Kept for compatibility with version 1.x: pages and layouts that still include this
+ * component keep working. Since version 2.0 the plugin adds the widget to every page
+ * itself, so the component outputs nothing; it can be removed from your theme.
+ */
 class AllInOneAccessibility extends ComponentBase
 {
-
     public function componentDetails()
     {
         return [
-            'name'        => 'All in One Accessibility',
-            'description' => 'Quick Web Accessibility Implementation with All in One Accessibility!'
+            'name'        => 'All in One Accessibility (not needed)',
+            'description' => 'Not needed since version 2.0: the widget is added to every page automatically. Safe to remove.',
         ];
     }
 
@@ -22,67 +21,13 @@ class AllInOneAccessibility extends ComponentBase
     {
         return [];
     }
-    
+
+    /**
+     * Version 1.x templates printed this URL. Empty since version 2.0, so an overridden
+     * component partial does not add a second widget.
+     */
     public function getWidgetTokenParam()
     {
-        /*return Settings::instance()->text;*/
-        $widget_setting_ada=Settings::instance();
-       
-        
-        /*$widget_setting_ada = ga_widget_settings();*/
-        $isenabled = isset($widget_setting_ada->aioa_is_enabled)?$widget_setting_ada->aioa_is_enabled:false;
-        $request_param=false;
-        if($isenabled) {
-            $color = (isset($widget_setting_ada->aioa_colorcode) && !empty($widget_setting_ada->aioa_colorcode))?$widget_setting_ada->aioa_colorcode:'420083';
-            $color = trim(str_replace('#','',$color));
-            $token = isset($widget_setting_ada->aioa_licensekey)?$widget_setting_ada->aioa_licensekey:'';
-            /*== Integrate API to check key is valid or not ===*/
-            
-            $iconposition='bottom_right';
-            if(isset($widget_setting_ada->aioa_iconposition)) {
-                $iconposition = str_replace('aioa_','',$widget_setting_ada->aioa_iconposition);
-            }
-            $iconsize='aioa-default-icon';
-            if(isset($widget_setting_ada->aioa_iconsize)) {
-                $iconsize = str_replace('_','-',$widget_setting_ada->aioa_iconsize);
-            }
-            $icontype='aioa-icon-type-1';
-            if(isset($widget_setting_ada->aioa_icontype)) {
-                $icontype = str_replace('_','-',$widget_setting_ada->aioa_icontype);
-            }
-            $time=rand(0,999);
-            $request_param='colorcode=#'.$color.'&token='.$token.'&t='.$time.'&position='.$iconposition.'.'.$icontype.'.'.$iconsize;
-        }
-    
-        $domain_prefix='www';
-        $responseCountry = \Http::post('https://ipapi.co/json/');
-        if (!$responseCountry->successful()) {
-        }
-        else {
-            $dataCountry = $responseCountry->json();
-            if(isset($dataCountry['in_eu']) && $dataCountry['in_eu']){
-                $domain_prefix='eu';
-            }
-        }
-        $request_param_script = 'https://'.$domain_prefix.'.skynettechnologies.com/accessibility/js/all-in-one-accessibility-js-widget-minify.js?'.$request_param;
-        return $request_param_script;
+        return '';
     }
-    
-    public function text()
-    {
-        /*return Settings::instance()->text;*/
-        return 'testText';
-    }
-    
-
-    public function icon()
-    {
-        if(Settings::get('randomIcon'))
-            $icon = Settings::get('icons')[rand(0, count(Settings::get('icons')) - 1)]['classes'];
-        else
-            $icon = Settings::get('selectedIcon');
-
-        return $icon;
-    }
-
 }

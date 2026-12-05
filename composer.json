@@ -1,8 +1,18 @@
 {
     "name": "skynettechnologies/allinoneaccessibility-plugin",
     "type": "october-plugin",
-    "description": "Quick Web Accessibility Implementation with All in One Accessibility!",
+    "description": "Free accessibility widget for October CMS: 190+ languages, content and color adjustments, reading mask and accessibility statement.",
+    "keywords": [
+        "october",
+        "octobercms",
+        "accessibility",
+        "wcag",
+        "ada",
+        "widget"
+    ],
+    "homepage": "https://www.skynettechnologies.com/october-cms-accessibility-widget",
     "require": {
+        "php": ">=8.0.2",
         "composer/installers": "~1.0"
     },
     "authors": [

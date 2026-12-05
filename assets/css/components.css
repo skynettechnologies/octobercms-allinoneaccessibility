@@ -1,0 +1,97 @@
+/**
+ * All in One Accessibility settings
+ * components.css
+ *
+ * Reusable pieces: buttons, cards, form fields, loading / error states
+ * and toast notifications.
+ */
+
+/* ---------- Buttons ---------- */
+
+#skynetaccessibility-settings .aioa-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: var(--control-h); padding: 0 18px; border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text);
+  font-weight: 600; text-decoration: none; white-space: nowrap; cursor: pointer;
+}
+#skynetaccessibility-settings .aioa-btn:hover { background: var(--surface-2); }
+#skynetaccessibility-settings .aioa-btn-primary { border-color: var(--btn-primary); background: var(--btn-primary); color: #fff; }
+#skynetaccessibility-settings .aioa-btn-primary:hover { border-color: var(--btn-primary-hover); background: var(--btn-primary-hover); }
+#skynetaccessibility-settings .aioa-btn[disabled] { opacity: .7; cursor: progress; }
+
+/* Square button with only an icon (theme toggle) */
+#skynetaccessibility-settings .aioa-btn-icon { width: var(--control-h); padding: 0; }
+#skynetaccessibility-settings .aioa-btn-icon svg { width: 20px; height: 20px; }
+
+/* Spinner shown in busy buttons and while loading */
+#skynetaccessibility-settings .aioa-spinner {
+  width: 18px; height: 18px; flex-shrink: 0; border-radius: 50%;
+  border: 2px solid currentColor; border-right-color: transparent; animation: aioa-spin .7s linear infinite;
+}
+@keyframes aioa-spin { to { transform: rotate(360deg); } }
+
+/* ---------- Cards ---------- */
+
+#skynetaccessibility-settings .aioa-card {
+  min-width: 0; padding: 22px; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow);
+}
+#skynetaccessibility-settings .aioa-card h2 { font-size: 17px; font-weight: 700; }
+#skynetaccessibility-settings .aioa-desc { margin: 2px 0 18px; font-size: 14px; color: var(--muted); }
+
+/* ---------- Form fields ---------- */
+
+#skynetaccessibility-settings .aioa-fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+#skynetaccessibility-settings .aioa-label { font-weight: 600; }
+#skynetaccessibility-settings .aioa-hint { margin-top: 7px; font-size: 13.5px; color: var(--muted); }
+#skynetaccessibility-settings .aioa-error { margin-top: 7px; font-size: 13.5px; color: var(--danger); }
+
+#skynetaccessibility-settings .aioa-select {
+  width: 100%; height: var(--control-h); padding: 0 12px; border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text);
+}
+#skynetaccessibility-settings .aioa-select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+/* Input with a fixed text before or after it ("#", "https://", "px") */
+#skynetaccessibility-settings .aioa-affix {
+  display: flex; height: var(--control-h); overflow: hidden; border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong); background: var(--surface);
+}
+#skynetaccessibility-settings .aioa-affix:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+#skynetaccessibility-settings .aioa-affix.is-invalid { border-color: var(--danger); }
+#skynetaccessibility-settings .aioa-affix input { flex: 1; min-width: 0; padding: 0 12px; border: 0; background: transparent; outline: none; }
+#skynetaccessibility-settings .aioa-affix-text { display: grid; place-items: center; padding: 0 12px; background: var(--surface-2); color: var(--muted); }
+#skynetaccessibility-settings .aioa-affix-text:first-child { border-right: 1px solid var(--border); }
+#skynetaccessibility-settings .aioa-affix-text:last-child { border-left: 1px solid var(--border); }
+
+/* Native checkboxes and radios in the brand color */
+#skynetaccessibility-settings input[type="checkbox"], #skynetaccessibility-settings input[type="radio"] { width: 18px; height: 18px; margin: 0; flex-shrink: 0; accent-color: var(--accent); }
+#skynetaccessibility-settings input[type="checkbox"]:not(.aioa-switch), #skynetaccessibility-settings input[type="radio"] { appearance: auto; }
+#skynetaccessibility-settings input[type="checkbox"]:not(.aioa-switch)::before, #skynetaccessibility-settings input[type="radio"]::before { content: none; }
+#skynetaccessibility-settings .aioa-check { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 16px; cursor: pointer; }
+
+/* ---------- Loading / error ---------- */
+
+#skynetaccessibility-settings .aioa-loading { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 88px 0; color: var(--muted); }
+#skynetaccessibility-settings .aioa-error-card { display: grid; justify-items: center; gap: 9px; padding: 44px 22px; text-align: center; }
+#skynetaccessibility-settings .aioa-error-card p { color: var(--muted); }
+
+/* ---------- Toasts ---------- */
+
+#skynetaccessibility-settings .aioa-toasts { position: fixed; top: 16px; left: 16px; right: 16px; z-index: 100; display: grid; justify-items: end; gap: 9px; pointer-events: none; }
+#skynetaccessibility-settings .aioa-toast {
+  pointer-events: auto; display: flex; align-items: flex-start; gap: 11px; width: 100%; max-width: 370px; padding: 14px;
+  border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+#skynetaccessibility-settings .aioa-toast.is-leaving { opacity: 0; transition: opacity .2s ease; }
+#skynetaccessibility-settings .aioa-toast-ic { width: 24px; height: 24px; flex-shrink: 0; display: grid; place-items: center; border-radius: 50%; color: #fff; }
+#skynetaccessibility-settings .aioa-toast-ic svg { width: 14px; height: 14px; }
+#skynetaccessibility-settings .aioa-toast.is-success .aioa-toast-ic { background: #16a34a; }
+#skynetaccessibility-settings .aioa-toast.is-error .aioa-toast-ic { background: #dc2626; }
+#skynetaccessibility-settings .aioa-toast-body { flex: 1; min-width: 0; }
+#skynetaccessibility-settings .aioa-toast-body strong { display: block; font-weight: 600; }
+#skynetaccessibility-settings .aioa-toast-body p { font-size: 13.5px; color: var(--muted); }
+#skynetaccessibility-settings .aioa-toast-body a { display: inline-block; margin-top: 4px; font-size: 13.5px; font-weight: 600; }
+#skynetaccessibility-settings .aioa-toast-close { width: 26px; height: 26px; flex-shrink: 0; display: grid; place-items: center; padding: 0; border: 0; border-radius: 5px; background: none; color: var(--muted); cursor: pointer; }
+#skynetaccessibility-settings .aioa-toast-close:hover { background: var(--surface-2); color: var(--text); }
+#skynetaccessibility-settings .aioa-toast-close svg { width: 15px; height: 15px; }

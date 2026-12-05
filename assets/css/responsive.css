@@ -1,0 +1,70 @@
+/**
+ * All in One Accessibility settings
+ * responsive.css
+ *
+ * Tablet (<= 720px) and phone (<= 600px) overrides, and reduced motion.
+ */
+
+@media (max-width: 720px) {
+  #skynetaccessibility-settings .aioa-columns, #skynetaccessibility-settings .aioa-pair { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  #skynetaccessibility-settings .aioa-page { padding: 16px 16px 36px; }
+  #skynetaccessibility-settings .aioa-logo { width: 42px; height: 42px; }
+  #skynetaccessibility-settings .aioa-brand h1 { font-size: 18px; }
+  #skynetaccessibility-settings .aioa-card { padding: 18px; }
+  #skynetaccessibility-settings .aioa-notice { padding: 18px; }
+
+  /* Full width buttons in the notices */
+  #skynetaccessibility-settings .aioa-notice-action { width: 100%; }
+  #skynetaccessibility-settings .aioa-notice-action .aioa-btn { width: 100%; }
+  #skynetaccessibility-settings .aioa-upgrade { padding: 18px 18px 16px; }
+  #skynetaccessibility-settings .aioa-upgrade h2 { font-size: 21px; }
+  #skynetaccessibility-settings .aioa-upgrade-cta, #skynetaccessibility-settings .aioa-btn-white { width: 100%; }
+
+  /* Position options: glyph above the label */
+  #skynetaccessibility-settings .aioa-pos-label { flex-direction: column; justify-content: center; gap: 5px; padding: 9px 4px; font-size: 13px; text-align: center; }
+
+  /* Live preview chip: icon only */
+  #skynetaccessibility-settings .aioa-live { padding: 4px; }
+  #skynetaccessibility-settings .aioa-live-text { display: none; }
+
+  #skynetaccessibility-settings .aioa-offset-row { grid-template-columns: 1fr 1fr; }
+  #skynetaccessibility-settings .aioa-offset-row .aioa-label { grid-column: 1 / -1; }
+
+  #skynetaccessibility-settings .aioa-icon-grid { grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 10px; }
+  #skynetaccessibility-settings .aioa-icon-grid .aioa-icon { width: 48px; }
+  /* Icon sizes: keep all five on one row (the "Extra small" caption is wider than its circle) */
+  #skynetaccessibility-settings .aioa-size-row { --scale: .7; gap: 12px 10px; }
+  #skynetaccessibility-settings .aioa-size-row .aioa-icon-caption { font-size: 12.5px; }
+
+  /* Tabs: labels may wrap to two lines, lock in the corner */
+  #skynetaccessibility-settings .aioa-tabs { gap: 4px; padding: 4px; }
+  #skynetaccessibility-settings .aioa-tab { position: relative; min-height: 54px; padding: 8px 6px; font-size: 13px; line-height: 1.25; }
+  #skynetaccessibility-settings .aioa-tab-lock { position: absolute; top: 4px; right: 4px; width: 18px; height: 18px; }
+
+  /* Paid Features */
+  #skynetaccessibility-settings .aioa-feature-title { font-size: 16px; }
+  #skynetaccessibility-settings .aioa-toggle-card { padding: 16px 18px; }
+
+  /* Lock card */
+  #skynetaccessibility-settings .aioa-lock { padding: 40px 10px 10px; }
+  #skynetaccessibility-settings .aioa-lock-card { padding: 22px 18px; }
+  #skynetaccessibility-settings .aioa-lock-text { font-size: 17px; }
+
+  /* Score: ring above the three figures */
+  #skynetaccessibility-settings .aioa-score-body { flex-direction: column; gap: 20px; }
+  #skynetaccessibility-settings .aioa-score-stats { width: 100%; }
+  #skynetaccessibility-settings .aioa-stat { padding: 0 10px; }
+  #skynetaccessibility-settings .aioa-stat-value { font-size: 20px; }
+  #skynetaccessibility-settings .aioa-stat-label, #skynetaccessibility-settings .aioa-stat-count { font-size: 12.5px; }
+}
+
+@media (max-width: 420px) {
+  #skynetaccessibility-settings .aioa-size-row { justify-content: space-between; column-gap: 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #skynetaccessibility-settings *, #skynetaccessibility-settings *::before, #skynetaccessibility-settings *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

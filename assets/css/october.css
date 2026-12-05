@@ -1,0 +1,18 @@
+/**
+ * All in One Accessibility settings
+ * october.css
+ *
+ * October CMS additions: the fit inside the backend page.
+ */
+
+/* Fill the backend content area with the panel background */
+#skynetaccessibility-settings { min-height: 100%; }
+
+/* The settings sidebar makes the panel much narrower than the window, so the score card
+   follows the panel width (responsive.css follows the window width) */
+#skynetaccessibility-settings .aioa-page { container-type: inline-size; }
+
+@container (max-width: 640px) {
+  #skynetaccessibility-settings .aioa-score-body { flex-direction: column; gap: 20px; }
+  #skynetaccessibility-settings .aioa-score-stats { width: 100%; }
+}

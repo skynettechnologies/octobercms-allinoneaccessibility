@@ -1,3 +1,6 @@
 1.0.1: First version of AllInOneAccessibility
 1.0.2: Updated version of AllInOneAccessibility
 1.0.3: Updated version of AllInOneAccessibility With New Settings and Widgets
+2.0.0:
+    - "New settings page: enable the widget, then customize it in the Appearance Design tab. Paid plans get the Paid Features and Accessibility Score tabs and a dashboard link. The widget is added to every page once its settings are set up."
+    - v2_0_0_keep_widget_for_upgrades.php

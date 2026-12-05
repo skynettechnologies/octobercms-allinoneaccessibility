@@ -1,172 +1,260 @@
-# **All in One Accessibility® - October CMS Accessibility Plugin**
+# All in One Accessibility® – Free ADA Accessibility Widget for October CMS
 
-## **Free WCAG, ADA, EAA accessibility plugin for October CMS websites!**
+This [free October CMS accessibility plugin](https://www.skynettechnologies.com/october-cms-accessibility-widget) makes your website more usable for people with visual, auditory, motor, or cognitive disabilities. It supports assistive technologies and helps align with WCAG 2.1, 2.2, ADA, EAA, Section 508, France RGAA, California Unruh, European EAA EN 301 549, UK Equality Act, Spain UNE 139803:2012, Australian DDA, Israeli Standard 5568, UAE Disability Act (Federal Law No. 29 of 2006), Saudi Web Accessibility Standards, Qatar National e-Accessibility Policy, Ontario AODA, Canada ACA, German BITV, Brazilian Inclusion Law (LBI 13.146/2015), JIS X 8341 (Japan), Italian Stanca Act, Indian RPwD Act, Switzerland DDA, and other [accessibility standards](https://www.skynettechnologies.com/accessibility-standards).
 
-This [Free October CMS accessibility plugin](https://www.skynettechnologies.com/october-cms-accessibility-widget) - adds an accessible experience for users with visual, auditory, motor, or cognitive disabilities. It supports assistive technologies, offers customizable updates, and enhances overall usability according to WCAG 2.1, 2.2, ADA, EAA, Section 508, France RGAA, California Unruh, European EAA EN 301 549, UK Equality Act, Spain UNE 139803:2012, Australian DDA, Israeli Standard 5568, Ontario AODA, Canada ACA, German BITV, Brazilian Inclusion Law (LBI 13.146/2015), JIS X 8341 (Japan), Italian Stanca Act, Indian RPwD Act, Switzerland DDA and other [accessibility standards](https://www.skynettechnologies.com/accessibility-standards).
+This lightweight [free ADA accessibility widget](https://www.skynettechnologies.com/free-website-accessibility-widget) quickly adds essential accessibility features that support inclusive browsing and compliance efforts.
 
-This [free accessibility widget](https://www.skynettechnologies.com/free-website-accessibility-widget) quickly add essential accessibility features through a lightweight, easy to install solution that supports inclusive browsing and compliance efforts.
+## Highlights
 
-**Core Features - What you get with free accessibility October CMS widget?**
+- **Free forever:** Essential accessibility features at no cost.
+- **Quick setup:** Installs in minutes with a lightweight script.
+- **Multilingual:** 190+ languages with automatic language detection.
+- **Customizable:** Match the widget's colors, size, icon, and position to your site's mobile and desktop designs.
+- **Free support:** Our support team helps with installation and any queries.
+- **Easy upgrade:** Upgrade to advanced accessibility anytime and get 100+ features, including screen reader, talk & type, and voice navigation. Try them with a [10-day free trial](https://ada.skynettechnologies.us/trial-subscription).
+
+## What You Get with the Free Widget
 
 - Auto-detect language
-- Supports 190+ multi-languages.
+- 190+ languages
 - Skip to Navigation / Content / Footer
-- Content Adjustment Options
-- Visual & Color Adjustments
-- Dynamic free October CMS accessibility module customization including colors, size, icon, and position
+- Content adjustment options
+- Visual & color adjustments
 - Reading mask
+- Widget customization (colors, size, icon, and position)
 - Accessibility statement
 
-Explore the [free accessibility widget features guide](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf).
+Explore the [**free accessibility widget features guide**](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf).
 
-**This free accessibility October CMS plugin is a great fit for:**
+## Who Is the Free Widget For?
 
-- Businesses, developers, agencies, content teams, ecommerce brands, educational institutions, and public-facing organizations using October CMS who want to improve WCAG accessibility, usability, and user experience quickly without complex development.
+Businesses, developers, agencies, content teams, ecommerce brands, educational institutions, and public-facing organizations using October CMS who want to improve WCAG accessibility, usability, and user experience quickly without complex development.
 
-**Why select free October CMS WCAG accessibility module - All in One Accessibility?**
+## Why Choose This Free Widget?
 
-- Supports alignment with global accessibility standards
-- Improves usability for users with visual, cognitive, and motor impairments.
-- Integrates smoothly with most October CMS themes.
-- Supports 190 plus multi languages and multisite for global accessibility reach.
-- Available at no cost for core accessibility features.
+- Aligns with global accessibility standards.
+- Improves usability for people with visual, cognitive, and motor impairments.
+- Integrates smoothly with most October CMS themes and templates.
+- Supports multisite setups for global reach.
+- Free support from our team for installation and queries.
+- Core features at no cost.
 
-### **SECURITY & PRIVACY NOTES**
+## Free vs Pro
 
-- This Free Accessibility October CMS module follows several data and application security practices, including ISO 9001:2015 & ISO 27001:2013, GDPR, CCPA, COPPA, HIPAA, and SOC 2 Type II.
-- Skynet Technologies USA LLC is an organizational member of IAAP and of W3C.
-- No personal data is intentionally stored by the module itself. Site owners are responsible for reviewing their own compliance requirements.
+See the full [free widget vs paid app comparison](https://www.skynettechnologies.com/installation-guide/free-vs-paid-accessibility-widget-comparison-video).
 
-### **LIMITATIONS**
+## Security and Privacy
 
-- Some advanced features require a commercial subscription.
+- This free accessibility plugin follows several data and application security practices, including ISO 9001:2015 & ISO 27001:2022, GDPR, CCPA, COPPA, HIPAA, and SOC 2 Type II.
+- Skynet Technologies USA LLC is an organizational member of IAAP and W3C.
+- No personal data is intentionally stored by the plugin itself.
+- Site owners are responsible for reviewing their own compliance requirements.
 
-For more details, visit [**October CMS accessibility plugin**](https://www.skynettechnologies.com/october-cms-accessibility-widget)**.**
+## Limitations
 
-## **FAQS**
+- Some advanced features require a commercial subscription and Paid Add-ons.
+- The plugin improves accessibility and usability but is not a full replacement for manual WCAG remediation.
 
-**Is this AI accessibility extension compatible with October CMS multisite?**
+For more details, visit [**October CMS accessibility plugin**](https://www.skynettechnologies.com/october-cms-accessibility-widget).
 
-Yes.
+## FAQs
 
-**Does this free October CMS accessibility plugin support multilingual October CMS sites?**
+**Does this free accessibility plugin support multilingual October CMS sites?**
 
 Yes. It supports 190+ languages.
 
-**Which October CMS themes are supported by WCAG accessibility October CMS plugin?**
+**Which languages do the screen reader, virtual keyboard, and other advanced features support?**
 
-Major October CMS themes including ARCHITECT, Bonjour, Bootstrap 5 - Starter Kit, HOUSE OF CHAIRS, LOGIS, MALL, Scaffold, Tailwind, Vanilla, Vesperr and many more are supported All in One Accessibility®.
+In the paid app, Screen Reader, Talk & Type, and Live Site Translation support 50+ languages; the Virtual Keyboard supports 40+ languages; Voice Navigation and Dictionary Search support 15+ languages. [See language support details](https://www.skynettechnologies.com/all-in-one-accessibility/languages).
 
-**How can I upgrade from free to Paid October CMS accessibility widget for upgrading accessibility features?**
+**How can I upgrade from the free widget to the paid app?**
 
-Upgrade to Paid subscription with **70 plus advanced features** and take website's accessibility to the next level. Checkout the steps for upgrading [free to paid October CMS accessibility widget](https://www.skynettechnologies.com/blog/upgrade-from-all-in-one-accessibility-free-widget-to-premium-version)**.**
+Upgrade to a paid subscription with 100+ advanced features. Check out the [upgrade steps](https://www.skynettechnologies.com/blog/upgrade-from-all-in-one-accessibility-free-widget-to-premium-version).
 
-**What additional features are available in the paid version of October CMS WCAG ADA EAA plugin?**
+**What additional features are available in the paid version?**
 
-The paid version of October CMS accessibility widget includes following features like screen reader, voice navigation, talk & type, virtual keyboard, accessibility profiles tailored for different users with disabilities group, Libras (Brazilian sign language), dictionary search, multi-language support (190+ languages), and many more. Pricing starts from \$25 / month. Explore more information about [accessibility widget](https://www.skynettechnologies.com/all-in-one-accessibility) and buy now.
+The paid app includes a screen reader, voice navigation, talk & type, virtual keyboard, dictionary search, 12 accessibility profiles tailored for different disability groups, Libras (Brazilian Sign Language), automated compliance accessibility reports, AI-based remediation guidelines, and more. Explore the [paid accessibility app](https://www.skynettechnologies.com/all-in-one-accessibility) and buy now.
 
-### **Supported Languages (190+ Languages)**
+**Can I try Pro before buying?**
+
+Yes. Pro comes with a [10-day free trial](https://ada.skynettechnologies.us/trial-subscription) that includes all features.
+
+**Which themes are supported?**
+
+ARCHITECT, Bonjour, Bootstrap 5 - Starter Kit, HOUSE OF CHAIRS, LOGIS, MALL, Scaffold, Tailwind, Vanilla, Vesperr, and many more.
+
+## Supported Languages (190+)
 
 English (USA), English (UK), English (Australian), English (Canadian), English (South Africa), Español, Español (Mexicano), Deutsch, عربى, Português, Português (Brazil), 日本語, Français, Italiano, Polski, Pусский, 中文, 中文 (Traditional), עִברִית, Magyar, Slovenčina, Suomenkieli, Türkçe, Ελληνικά, Latinus, Български, Català, Čeština, Dansk, Nederlands, हिंदी, Bahasa Indonesia, 한국인, Lietuvių, Bahasa Melayu, Norsk, Română, Slovenščina, Svenska, แบบไทย, Українська, Việt Nam, বাঙালি, සිංහල, አማርኛ, Hmoob, မြန်မာ, Eesti keel, latviešu, Cрпски, Hrvatski, ქართული, ʻŌlelo Hawaiʻi, Cymraeg, Cebuano, Samoa, Kreyòl ayisyen, Føroyskt, Crnogorski, Azerbaijani, Euskara, Tagalog, Galego, Norsk Bokmål, فارسی, ਪੰਜਾਬੀ, shqiptare, Hայերեն, অসমীয়া, Aymara, Bamanankan, беларускі, bosanski, Corsu, ދިވެހި, Esperanto, Eʋegbe, Frisian, guarani, ગુજરાતી, Hausa, íslenskur, Igbo, Gaeilge, basa jawa, ಕನ್ನಡ, қазақ, ខ្មែរ, Kinyarwanda, Kurdî, Кыргызча, ພາສາລາວ, Lingala, Luganda, lëtzebuergesch, македонски, Malagasy, മലയാളം, Malti, Maori, मराठी, Монгол, नेपाली, Sea, ଓଡିଆ, Afaan Oromoo, پښتو, Runasimi, संस्कृत, Gàidhlig na h-Alba, Sesotho, Shona, سنڌي, Soomaali, basa Sunda, kiswahili, тоҷикӣ, தமிழ், Татар, తెలుగు, ትግሪኛ, Tsonga, Türkmenler, Ride, اردو, ئۇيغۇر, o'zbek, isiXhosa, יידיש, Yoruba, Zulu, भोजपुरी, डोगरी, कोंकणी, Kurdî, Krio, मैथिली, Meiteilon, Mizo tawng, Sepedi, Ilocano, دری
 
-### **Installation Steps**
-## Install Plugin
+## Prerequisites
 
-- Plugin:install - downloads and installs the plugin by its name. The next example will install a plugin called SkynetTechnologies.Allinoneaccessibility.
-    ``` bash
-    php artisan plugin:install skynettechnologies.allinoneaccessibility
-    ```
-- You may install a plugin from a remote source using the --from option.
-    ``` bash
-    php artisan plugin:install skynettechnologies.allinoneaccessibility --from=git@github.com:skynettechnologies/octobercms-allinoneaccessibility.git
-    ```
-- Use the --want option to specify a target branch or version.
-    ``` bash
-    php artisan plugin:install skynettechnologies.allinoneaccessibility --from=git@github.com:skynettechnologies/octobercms-allinoneaccessibility.git --want=dev-main
-    ```
+- October CMS 3.x or 4.x
+- PHP 8.0.2 or higher (PHP 8.2 or higher for October CMS 4)
+- A backend administrator with the "Manage the accessibility widget" permission (all superusers have it)
+- The website's domain in `APP_URL`, or the backend opened on the website's domain. Local addresses such as `localhost` and IP addresses can't be registered.
+- Your server must be able to connect to `https://ada.skynettechnologies.us`, `https://freeada.skynettechnologies.com` and `https://skynetaccessibilityscan.com`. The settings page loads and saves the widget settings through them.
 
-- Check out our [**October CMS WCAG accessibility widget installation steps**](https://www.skynettechnologies.com/october-cms-accessibility-widget/installation-video)**.**
+- Tested and verified on October CMS 4.4.14
 
-**Visit the October CMS Accessibility Improvements Demo to see how does it perform with improved accessibility features:**
+## Installation
 
-<https://youtu.be/X70XtvGyvSs?si=RQpGHZS83ocQYqHV>
+**Option 1 – October CMS admin panel (Marketplace)**
 
-### **CORS Policy Configuration**
+1. Log in to the October CMS admin panel.
+2. Go to **Settings → Software Updates** (System section) and select **Install Plugins**. The site must be attached to your octobercms.com project (**Attach Project** on the same page).
+3. Search for **All in One Accessibility** (`SkynetTechnologies.AllInOneAccessibility`) and install it.
 
-To avoid CORS policy issues, ensure the following URLs are allowed in your website. These URLs should be added to your CORS configuration or trusted domains list.
+**Option 2 – Command line**
+
+```bash
+php artisan plugin:install SkynetTechnologies.AllInOneAccessibility
+```
+
+**Option 3 – Composer**
+
+```bash
+composer require skynettechnologies/allinoneaccessibility-plugin
+php artisan october:migrate
+```
+
+**Option 4 – Upload the plugin files**
+
+1. Extract the plugin zip so the files end up in `plugins/skynettechnologies/allinoneaccessibility/` (the folder names must be exactly `skynettechnologies` and `allinoneaccessibility`).
+2. Run `php artisan october:migrate`, or select **Migrate Database** in **Settings → Software Updates → Manage Plugins**.
+
+After installing, open **Settings → All in One Accessibility → Widget setting**. The first time, the plugin checks for an existing Skynet Technologies registration of your domain and sets up the free widget if the domain is new; this sends the site domain and your October CMS name and email address to Skynet Technologies. Once setup has finished, the widget appears on every page of your website. No theme or layout changes are needed.
+
+To remove the widget from your pages, disable the plugin in **Settings → Software Updates → Manage Plugins**; your widget settings stay stored at Skynet Technologies.
+
+**Upgrading from version 1.x:** sites that used version 1.x keep the widget on their pages. Open **Settings → All in One Accessibility → Widget setting** once to load your widget settings. The `allInOneAccessibility` component is no longer needed, because the widget is added to every page automatically; you can remove it from your layouts.
+
+Package name: `skynettechnologies/allinoneaccessibility-plugin`
+
+Check out our [**October CMS WCAG accessibility widget installation steps**](https://www.skynettechnologies.com/blog/october-cms-web-accessibility-widget-installation).
+
+## Configuration
+
+Configure the widget from the October CMS admin panel.
+
+**Path:** Settings → All in One Accessibility → Widget setting
+
+**Steps:**
+
+1. Log in to the October CMS admin panel.
+2. Navigate to Settings → All in One Accessibility → Widget setting.
+3. Configure options (color, icon type, position, size).
+4. Save your changes.
+
+Paid plans also get the **Paid Features** tab (widget position for mobile, custom accessibility statement and report-a-problem links, widget behavior), the **Accessibility Score** tab and a **Dashboard** link.
+
+The settings page uses the backend color mode (**Settings → Branding & Appearance → Color mode**, or the light / dark choice in your account menu).
+
+## Demo
+
+See how the widget performs with improved accessibility features:
+
+[![Free accessibility widget demo video](https://img.youtube.com/vi/VMHx30aUnR4/0.jpg)](https://www.youtube.com/watch?v=VMHx30aUnR4)
+
+## CORS Policy Configuration
+
+To avoid CORS policy issues, ensure the following URLs are allowed on your website. Add them to your CORS configuration or trusted domains list.
 
 | **Domain** | **Description** | **Usage** |
 | --- | --- | --- |
 | https://\*.skynettechnologies.com | Skynet Technologies (Global Domain) | API access and resources |
 | https://\*.skynettechnologies.us | Skynet Technologies (US Domain) | API access and resources |
+| https://skynetaccessibilityscan.com | SkynetAccessibility Scanner | Accessibility scan results and score |
 | https://\*.googleapis.com | Google APIs | Services like Fonts, Translation |
 | https://\*.gstatic.com | Fonts APIs | Custom Fonts |
-| <https://vlibras.gov.br> | VLibras - Brazilian Sign Language Service | Sign Language |
+| https://vlibras.gov.br | VLibras – Brazilian Sign Language Service | Sign Language |
+| https://ipapi.co | ipapi – IP Geolocation API | Called once during installation to detect an EU location and add the EU-based widget script (endpoint: `/json/`) |
 
-### **Instructions**
+**Instructions**
 
-- Update your server's CORS configuration to include these URLs.
-- Ensure wildcard subdomains (\*) are supported where necessary.
-- Verify the application functionality by testing requests to these domains.
-- If issues persist, consult the documentation for CORS configuration guidance.
+1. Update your server's CORS configuration to include these URLs.
+2. Ensure wildcard subdomains (\*) are supported where necessary.
+3. Verify functionality by testing requests to these domains.
+4. If issues persist, consult the documentation for CORS configuration guidance.
 
-### **Documentation**
+## Documentation
 
-- [**October CMS Accessibility Plugin**](https://www.skynettechnologies.com/october-cms-accessibility-widget)
-- **[How to install an Accessibility October CMS EAA compliance app?](https://www.skynettechnologies.com/blog/october-cms-web-accessibility-widget-installation)**
-- [**October CMS WCAG compliance accessibility - Features Guide**](https://www.skynettechnologies.com/sites/default/files/accessibility-widget-features-list.pdf)
+- [**October CMS Accessibility plugin**](https://www.skynettechnologies.com/october-cms-accessibility-widget)
+- [**How to install the accessibility widget on October CMS**](https://www.skynettechnologies.com/blog/october-cms-web-accessibility-widget-installation)
+- [**Free Accessibility Widget Features Guide**](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf)
+- [**Free Widget vs Paid App Comparison**](https://www.skynettechnologies.com/installation-guide/free-vs-paid-accessibility-widget-comparison-video)
+
+## Support
 
 **Submit a Support Request**
-Please visit our [**support page**](https://www.skynettechnologies.com/report-accessibility-problem) and fill out the form. Our team will get back to you as soon as possible.
+
+Visit our [**support page**](https://www.skynettechnologies.com/report-accessibility-problem) and fill out the form. Our team will get back to you as soon as possible.
 
 **Send Us an Email**
-Alternatively, you can send an email to our support team: [**hello@skynettechnologies.com**](mailto:hello@skynettechnologies.com)
 
-**Accessibility Paid Add-on Services**
-**[October CMS manual accessibility audit](https://www.skynettechnologies.com/website-accessibility-audit)**
+Email our support team: [**hello@skynettechnologies.com**](mailto:hello@skynettechnologies.com)
 
-- Enhance inclusivity and user experience by evaluating October CMS website's accessibility by [web accessibility consultant](https://www.skynettechnologies.com/web-accessibility-consultant).
-- WCAG 2.0 / WCAG 2.1 / WCAG 2.2 Level AA conformance testing
-- Automated, semi-automated testing
-- Manual testing
+## Accessibility Paid Add-on Services
+
+[**Manual Accessibility Audit**](https://www.skynettechnologies.com/website-accessibility-audit)
+
+- Evaluate your website's accessibility with a [web accessibility consultant](https://www.skynettechnologies.com/web-accessibility-consultant).
+- WCAG 2.0 / 2.1 / 2.2 Level AA conformance testing
+- Automated, semi-automated, and manual testing
 - Simple before-after UI/UX recommendations on how to fix the issues
 - Comprehensive audit report
 
-**[October CMS site manual accessibility remediation](https://www.skynettechnologies.com/full-website-accessibility-remediation)**
+[**Manual Accessibility Remediation**](https://www.skynettechnologies.com/full-website-accessibility-remediation)
 
-Enhance October CMS website accessibility and inclusivity with our manual accessibility remediation add-on. This service includes fixing accessibility issues and thorough remediation of website manually. Our experts ensure accessibility with WCAG standards, improve user experience for those with disabilities, and provide a detailed report on the improvements made.
+Our experts manually fix accessibility issues across your website to meet WCAG standards, improve the experience for people with disabilities, and provide a detailed report of the improvements made.
 
-[**PDF/Document Accessibility Remediation**](https://www.skynettechnologies.com/pdf-accessibility-remediation)
+[**VPAT Report / Accessibility Conformance Report (ACR)**](https://www.skynettechnologies.com/vpat-accessibility-conformance-report)
 
-The PDF / Document Remediation provides a list of inaccessible PDFs and remediated PDFs from where you can request PDF remediation service.
+The Voluntary Product Accessibility Template (VPAT), also known as an Accessibility Conformance Report (ACR), starts with an audit and documents the current accessibility of a website, application, or other digital asset.
 
-**[VPAT Report/Accessibility Conformance Report (ACR)](https://www.skynettechnologies.com/vpat-accessibility-conformance-report)**
+## Accessibility Paid Add-ons
 
-The Voluntary Product Accessibility Template (VPAT), also known as an ACR (Accessibility Conformance Report) starts with an audit and provides current details for an accessible website, application, or any other digital assets.
+A faster, cost-effective way to extend accessibility across your website and documents.
 
-**Accessibility October CMS Widget Paid Add-ons**
+[**SkynetAccessibility Scanner**](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring)
+
+Automatically scan and monitor your website for WCAG and ADA issues, and track compliance progress quickly.
+
+[**SkynetA11y PDF Remediation**](https://www.skynettechnologies.com/pdf-accessibility-remediation)
+
+AI-powered PDF accessibility remediation - upload PDFs, scan website PDFs, and download remediated files.
+
+[**MS Office File Accessibility Checker**](https://www.skynettechnologies.com/file-accessibility-checker)
+
+Microsoft Office files (Word, Excel, PowerPoint) accessible quickly and cost-effectively.
+
+[**Voice Search**](https://www.skynettechnologies.com/voice-enabled-search)
+
+Let visitors search your website using their voice.
+
 [**White Label Accessibility**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
 
-Remove the Skynet Technologies logo as well as all of the footer links, popups, report a problem link and more for full white label control.
+Remove the Skynet Technologies logo and all footer links, popups, the "report a problem" link, and more for full white-label control.
 
-[**Instant live site translations**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons) **for October CMS sites**
+[**Instant Live Site Translations**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
 
-Translate October CMS site into over 190 languages instantly to enhance accessibility for non-native speakers, individuals with language acquisition difficulties, and those with learning disabilities.
+Translate your website into over 190 languages instantly to enhance accessibility for non-native speakers, individuals with language acquisition difficulties, and those with learning disabilities.
 
-[**Modify Accessibility Menu**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons) **for October CMS websites**
+[**Modify Accessibility Menu**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
 
-Build and fine-tune widget with the Modify Menu option. Reorder, remove and restructure the widget buttons to fit users' specific accessibility needs.
+Reorder, remove, and restructure menu buttons to fit users' specific accessibility needs.
 
-**October CMS Accessibility Partnership Opportunities**
-[**October CMS accessibility agencies partnership**](https://www.skynettechnologies.com/agency-partners)
+## Partnership Opportunities
 
-Partner with us as an agency to provide comprehensive October CMS ADA, EAA, WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
+[**Agency Accessibility Partnership**](https://www.skynettechnologies.com/agency-partners)
 
-[**October CMS accessibility affiliate partnership**](https://www.skynettechnologies.com/affiliate-partner)
+Partner with us as an agency to provide comprehensive ADA, EAA, and WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
 
-Sign up for our affiliate program and earn commissions by promoting accessibility plugin. Share our widget with your network and help businesses improve their website accessibility while generating revenue.
+[**Affiliate Partnership**](https://www.skynettechnologies.com/affiliate-partner)
 
-For more details, explore  [**October CMS accessibility partnership opportunities**](https://www.skynettechnologies.com/partner-program)
+Earn commissions by promoting our accessibility solutions and help businesses improve their website accessibility.
+
+For more details, explore [**accessibility partnership opportunities**](https://www.skynettechnologies.com/partner-program).
 
 ## Screenshots
 
@@ -178,13 +266,20 @@ For more details, explore  [**October CMS accessibility partnership opportunitie
 
 ![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-4-free.jpg?v=3)
 
-## Video
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-5-free.jpg?v=3)
 
-[![All in One Accessibility](https://img.youtube.com/vi/I-DjgZyleeI/0.jpg)](https://www.youtube.com/watch?v=I-DjgZyleeI)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-6-free.jpg?v=3)
 
-**Credits**
-This addon is developed and maintained by [website accessibility remediation company](https://www.skynettechnologies.com/) - Skynet Technologies USA LLC
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-7-free.jpg?v=3)
 
-### **Current Maintainers**
+## Credits
+
+This plugin is developed and maintained by [website accessibility remediation company](https://www.skynettechnologies.com/) – Skynet Technologies USA LLC.
+
+## Current Maintainers
 
 - [**Skynet Technologies USA LLC**](https://github.com/skynettechnologies)
+
+---
+
+_README Version: 26.10.27_

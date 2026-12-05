@@ -1,0 +1,48 @@
+/**
+ * All in One Accessibility settings
+ * base.css
+ *
+ * Reset, typography (system font), page layout and the header.
+ */
+
+/* ---------- Reset ---------- */
+
+#skynetaccessibility-settings *, #skynetaccessibility-settings *::before, #skynetaccessibility-settings *::after { box-sizing: border-box; }
+#skynetaccessibility-settings [hidden] { display: none !important; }
+
+#skynetaccessibility-settings {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+#skynetaccessibility-settings h1, #skynetaccessibility-settings h2, #skynetaccessibility-settings h3, #skynetaccessibility-settings p { margin: 0; }
+#skynetaccessibility-settings a { color: var(--link); }
+#skynetaccessibility-settings button, #skynetaccessibility-settings input, #skynetaccessibility-settings select { font: inherit; color: inherit; }
+#skynetaccessibility-settings :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* Hidden on screen, still read by screen readers */
+#skynetaccessibility-settings .visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* ---------- Page ---------- */
+
+#skynetaccessibility-settings .aioa-page { max-width: 900px; margin: 0 auto; padding: 24px 20px 44px; }
+
+/* ---------- Header ---------- */
+
+#skynetaccessibility-settings .aioa-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin-bottom: 22px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+}
+#skynetaccessibility-settings .aioa-brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+#skynetaccessibility-settings .aioa-logo { width: 48px; height: 48px; flex-shrink: 0; }
+#skynetaccessibility-settings .aioa-logo-circle { fill: var(--brand); } /* official logo purple in both themes */
+#skynetaccessibility-settings .aioa-brand h2 { font-size: 22px; font-weight: 800; letter-spacing: -.01em; line-height: 1.2; }
+#skynetaccessibility-settings .aioa-brand p { font-size: 13.5px; color: var(--muted); }

@@ -1,120 +1,106 @@
-<?php
+<?php namespace SkynetTechnologies\AllInOneAccessibility;
 
-namespace SkynetTechnologies\AllInOneAccessibility;
-
+use App;
 use Backend;
-use System\Classes\PluginBase;
 use Event;
-use Lang;
-
-use SkynetTechnologies\AllInOneAccessibility\Models\Settings;
+use SkynetTechnologies\AllInOneAccessibility\Classes\WidgetSite;
+use System\Classes\PluginBase;
+use Throwable;
 
 /**
- * FooterSignature Plugin Information File
+ * All in One Accessibility plugin.
+ *
+ * Settings > All in One Accessibility > Widget setting (controllers/Widget.php) sets up the widget and edits its
+ * appearance, which Skynet Technologies stores for the website domain. Once set up, the widget
+ * script is added to every CMS page while the plugin is enabled (Manage Plugins).
  */
 class Plugin extends PluginBase
 {
-    /**
-     * @var array Plugin dependencies
-     */
-    public $require = ['RainLab.Translate'];
-    
-    /**
-     * Returns information about this plugin.
-     *
-     * @return array
-     */
+    public const PERMISSION = 'skynettechnologies.allinoneaccessibility.manage';
+
+    // Version added to the backend icon stylesheet URL
+    private const ICON_CSS_VERSION = '2.0.0';
+
     public function pluginDetails()
     {
         return [
-            'name'       => 'All in One Accessibility',
-            'description' => 'Quick Web Accessibility Implementation with All in One Accessibility!',
-            'author'      => 'SkynetTechnologies',
-            'icon'        => 'icon-pencil-square'
+            'name'        => 'skynettechnologies.allinoneaccessibility::lang.plugin.name',
+            'description' => 'skynettechnologies.allinoneaccessibility::lang.plugin.description',
+            'author'      => 'Skynet Technologies',
+            'icon'        => 'icon-skynet-aioa',
+            'homepage'    => 'https://www.skynettechnologies.com/october-cms-accessibility-widget',
         ];
     }
-    
-    /**
-     * Register method, called when the plugin is first registered.
-     *
-     * @return void
-     */
-    public function register()
-    {
-    
-    }
-    
-    /**
-     * Boot method, called right before the request route.
-     *
-     * @return array
-     */
+
     public function boot()
     {
-        $domain_prefix='www';
-        $responseCountry = \Http::post('https://ipapi.co/json/');
-        if (!$responseCountry->successful()) {
+        // Backend: the All in One Accessibility icon (icon-skynet-aioa) for the Settings sidebar
+        if (App::runningInBackend()) {
+            Event::listen('backend.page.beforeDisplay', function ($controller) {
+                $controller->addCss('/plugins/skynettechnologies/allinoneaccessibility/assets/css/backend-icon.css', self::ICON_CSS_VERSION);
+            });
         }
-        else {
-            $dataCountry = $responseCountry->json();
-            if(isset($dataCountry['in_eu']) && $dataCountry['in_eu']){
-                $domain_prefix='eu';
-            }
-        }
-        $time=rand(0,999);
-        $request_param ='colorcode=#420083&token=&t='.$time.'&position=bottom_right';
-        $request_param_script = 'https://'.$domain_prefix.'.skynettechnologies.com/accessibility/js/all-in-one-accessibility-js-widget-minify.js?'.$request_param;
 
-        Event::listen('cms.page.beforeDisplay', function ($controller, $url, $page) use($request_param_script) {
-         $controller->addJs($request_param_script);
+        // October CMS 4 passes the page content by reference
+        Event::listen('cms.page.postProcessContent', function ($controller, $url, $page, &$content) {
+            $content = self::withWidget($content);
+        });
+
+        // October CMS 3 (still fired, deprecated, by October CMS 4: the widget is added only once)
+        Event::listen('cms.page.postprocess', function ($controller, $url, $page, $dataHolder) {
+            $dataHolder->content = self::withWidget($dataHolder->content);
         });
     }
-    
+
     /**
-     * Registers any front-end components implemented in this plugin.
-     *
-     * @return array
+     * Page content with the widget script, when the widget is set up for this domain.
      */
+    private static function withWidget($content)
+    {
+        if (!is_string($content)) {
+            return $content;
+        }
+
+        try {
+            return WidgetSite::shouldShowWidget() ? WidgetSite::injectWidget($content) : $content;
+        }
+        catch (Throwable $e) {
+            return $content; // never break a page because of the widget
+        }
+    }
+
     public function registerComponents()
     {
+        // Kept so pages and layouts that still use the component keep working; it outputs nothing.
         return [
-            'SkynetTechnologies\AllInOneAccessibility\Components\AllInOneAccessibility' => 'allInOneAccessibility',
+            \SkynetTechnologies\AllInOneAccessibility\Components\AllInOneAccessibility::class => 'allInOneAccessibility',
         ];
     }
-    
-    /**
-     * Registers any back-end permissions used by this plugin.
-     *
-     * @return array
-     */
+
     public function registerPermissions()
     {
-        return [];
+        return [
+            self::PERMISSION => [
+                'tab'   => 'skynettechnologies.allinoneaccessibility::lang.plugin.name',
+                'label' => 'skynettechnologies.allinoneaccessibility::lang.permissions.manage',
+            ],
+        ];
     }
-    
-    /**
-     * Registers back-end navigation items for this plugin.
-     *
-     * @return array
-     */
-    public function registerNavigation()
-    {
-        return [];
-    }
-    
-    /* Registers setting for this plugin. */
+
     public function registerSettings()
     {
         return [
             'settings' => [
-                'label'       => 'All in One Accessibility',
-                'description' => 'Quick Web Accessibility Implementation with All in One Accessibility!',
-                'category'    => 'All in One Accessibility',
-                'icon'        => 'icon-pencil-square',
-                'class'       => Settings::class,
+                // Settings sidebar: All in One Accessibility > Widget setting
+                'label'       => 'skynettechnologies.allinoneaccessibility::lang.settings.label',
+                'description' => 'skynettechnologies.allinoneaccessibility::lang.settings.description',
+                'category'    => 'skynettechnologies.allinoneaccessibility::lang.plugin.name',
+                'icon'        => 'icon-skynet-aioa', // assets/css/backend-icon.css
+                'url'         => Backend::url('skynettechnologies/allinoneaccessibility/widget'),
                 'order'       => 500,
-                'keywords'    => 'All in One Accessibility'
-            ]
+                'keywords'    => 'accessibility wcag ada widget',
+                'permissions' => [self::PERMISSION],
+            ],
         ];
     }
 }
